@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services Offered | Mallareddy Kural - Front End Solutions</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore Mallareddy Kural's web development services including responsive design, interactive single-page apps, and layout performance tuning. Calculate a custom project estimate.">
+  <meta name="keywords" content="Mallareddy Kural, Frontend Developer Services, Responsive Design, JavaScript Web Apps, Quote Calculator, Collaboration Workflow">
+  <meta name="author" content="Mallareddy Kural">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Background Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Mallareddy<span>.dev</span></a>
+      
+      <!-- Desktop Navigation Menu -->
+      <div class="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+            <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+          
+          <button id="burgerBtn" class="icon-btn burger-menu" aria-label="Open mobile menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="6" x2="20" y2="6"></line>
+              <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer Overlay Menu -->
+  <div id="mobileDrawer" class="mobile-menu-drawer">
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <a href="index.html" class="logo">Mallareddy<span>.dev</span></a>
+        <button id="closeDrawerBtn" class="icon-btn" aria-label="Close mobile menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div style="margin-top: auto; text-align: center; font-size: 0.85rem; color: var(--text-muted);">
+        <p>© 2026 Mallareddy Kural</p>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="services">
+      <div class="container">
+        <h1 class="section-title">My <span>Services</span></h1>
+        <p class="section-subtitle">Stunning designs coupled with organized, robust vanilla web engineering. Here's what I can create for you.</p>
+        
+        <!-- Services Cards Grid -->
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <div class="glass-card service-card">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Responsive Web Design</h3>
+            <p>
+              I build mobile-first web interfaces that automatically adapt to all viewports, ensuring pixel-perfect alignment. Leveraging modular CSS Flexbox and Grid layouts, your website will look premium on high-DPI displays, tablets, and phones.
+            </p>
+            <ul class="service-features">
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Fluid Layout Adjustments
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                High-Resolution Asset Scaling
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Glassmorphic Styles & Blobs
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Service Card 2 -->
+          <div class="glass-card service-card">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Interactive Web Applications</h3>
+            <p>
+              By utilizing clean vanilla Javascript, I can add highly dynamic capabilities to your pages without bloated frameworks. This includes real-time calculations, browser state persistence, API fetches, form validations, and tab-swapping interfaces.
+            </p>
+            <ul class="service-features">
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                DOM Scripted UI Interactions
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Browser LocalStorage Integration
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Robust Form Audits & Alerts
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Service Card 3 -->
+          <div class="glass-card service-card">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3Z"></path>
+                <path d="M6 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3Z"></path>
+                <path d="M12 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3Z"></path>
+              </svg>
+            </div>
+            <h3>SEO & Performance Tuning</h3>
+            <p>
+              Fast rendering is crucial. I optimize your scripts and files to guarantee top-tier page load velocities. I write clean, semantic HTML structures that search engine robots love, helping you rank higher in search results automatically.
+            </p>
+            <ul class="service-features">
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Highly Structured Semantic HTML
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Optimized Layout File Sizes
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Perfect Core Web Vitals Marks
+              </li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Interactive Collaboration Roadmap -->
+        <div class="collaboration">
+          <h3>How We Collaborate</h3>
+          <div class="workflow-steps">
+            <!-- Step 1 -->
+            <div class="glass-card workflow-card">
+              <div class="workflow-step-num">1</div>
+              <h4>Discovery</h4>
+              <p>We map out the core objectives, outline all desired sections, and outline project specs.</p>
+            </div>
+            <!-- Step 2 -->
+            <div class="glass-card workflow-card">
+              <div class="workflow-step-num">2</div>
+              <h4>Visual Design</h4>
+              <p>We establish premium colors, establish clean text systems, and draft page layout grids.</p>
+            </div>
+            <!-- Step 3 -->
+            <div class="glass-card workflow-card">
+              <div class="workflow-step-num">3</div>
+              <h4>Code Engineering</h4>
+              <p>I write semantic structures, write highly fluid styles, and write responsive behaviors.</p>
+            </div>
+            <!-- Step 4 -->
+            <div class="glass-card workflow-card">
+              <div class="workflow-step-num">4</div>
+              <h4>Final Launch</h4>
+              <p>We run speed benchmarks, run cross-browser checks, and push your site live.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Interactive Quote Estimator Widget -->
+        <div class="estimator-section">
+          <div class="glass-card estimator-card">
+            <h3>Interactive Estimate Calculator</h3>
+            <p class="intro">Pick your features below to dynamically calculate a baseline investment estimation for your project.</p>
+            
+              <form id="estimatorForm" onsubmit="event.preventDefault();">
+                <!-- Item 1: Scope -->
+                <div class="form-group-estimator">
+                  <label>1. Select Project Scope</label>
+                  <div class="estimator-options" id="estimatorScope">
+                    <div class="estimator-option active" data-value="75" data-label="Landing Page">
+                      <h5>Landing Page</h5>
+                      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">$75 Base Price</p>
+                    </div>
+                    <div class="estimator-option" data-value="150" data-label="Portfolio Website">
+                      <h5>Portfolio Website</h5>
+                      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">$150 Base Price</p>
+                    </div>
+                    <div class="estimator-option" data-value="350" data-label="Web Application">
+                      <h5>Web Application</h5>
+                      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">$350 Base Price</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Item 2: Visual Detail -->
+                <div class="form-group-estimator">
+                  <label>2. Visual Details & Styling</label>
+                  <div class="estimator-options" id="estimatorVisual">
+                    <div class="estimator-option active" data-value="0" data-label="Simple & Neat">
+                      <h5>Simple & Neat</h5>
+                      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">+$0 Added</p>
+                    </div>
+                    <div class="estimator-option" data-value="50" data-label="Premium UI">
+                      <h5>Premium UI</h5>
+                      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">+$50 Added</p>
+                    </div>
+                    <div class="estimator-option" data-value="100" data-label="Advanced Animations">
+                      <h5>Advanced Animations</h5>
+                      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">+$100 Added</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Item 3: Delivery Timeline -->
+                <div class="form-group-estimator">
+                  <label>3. Delivery Priority</label>
+                  <div class="estimator-options" id="estimatorDelivery">
+                    <div class="estimator-option active" data-value="0" data-label="2-3 Weeks">
+                      <h5>2-3 Weeks</h5>
+                      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">+$0 Added</p>
+                    </div>
+                    <div class="estimator-option" data-value="50" data-label="1 Week">
+                      <h5>1 Week</h5>
+                      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">+$50 Added</p>
+                    </div>
+                    <div class="estimator-option" data-value="100" data-label="48 Hours">
+                      <h5>48 Hours</h5>
+                      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">+$100 Added</p>
+                    </div>
+                  </div>
+                </div>
+              </form>
+              
+              <!-- Estimation Output Display -->
+              <div class="estimator-result">
+                <div class="estimator-result-label">Approximate Project Quote</div>
+                <div class="estimator-result-price" id="estimatorPrice">$75</div>
+                <div class="estimator-result-desc" id="estimatorDesc">Landing Page + Simple & Neat + 2-3 Weeks</div>
+              </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Toast Notification System -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="logo">Mallareddy<span>.dev</span></a>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="copyrightYear">2026</span> Mallareddy Kural. All rights reserved.</p>
+        <p>Engineered with HTML, CSS, and Vanilla JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

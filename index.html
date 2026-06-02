@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mallareddy Kural | Front End Web Developer Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Mallareddy Kural - A passionate front-end web developer building clean, responsive, and highly interactive websites with HTML, CSS, and modern JavaScript.">
+  <meta name="keywords" content="Mallareddy Kural, Front End Developer, Web Developer Portfolio, HTML CSS Javascript, Responsive Design, Freelance Web Developer">
+  <meta name="author" content="Mallareddy Kural">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="logoLink">Mallareddy<span>.dev</span></a>
+      
+      <!-- Desktop Navigation Menu -->
+      <div class="nav-menu">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+        <div class="nav-actions">
+          <!-- Theme Switcher Button -->
+          <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+            <!-- Sun Icon (shown in dark theme) -->
+            <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <!-- Moon Icon (shown in light theme) -->
+            <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+          
+          <!-- Mobile Menu Drawer Toggle -->
+          <button id="burgerBtn" class="icon-btn burger-menu" aria-label="Open mobile menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="6" x2="20" y2="6"></line>
+              <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer Overlay Menu -->
+  <div id="mobileDrawer" class="mobile-menu-drawer">
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <a href="index.html" class="logo">Mallareddy<span>.dev</span></a>
+        <button id="closeDrawerBtn" class="icon-btn" aria-label="Close mobile menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div style="margin-top: auto; text-align: center; font-size: 0.85rem; color: var(--text-muted);">
+        <p>© 2026 Mallareddy Kural</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Hero Section -->
+  <main>
+    <section class="hero" id="home-hero">
+      <div class="container hero-grid">
+        <!-- Hero Left Side Content -->
+        <div class="hero-left">
+          <div class="one">Welcome to my universe</div>
+          <h1>Hi, I'm <span class="accent">Mallareddy Kural</span>.<br>I am a <span class="typed-text" id="typedText"></span></h1>
+          <p>
+            I build responsive, pixel-perfect, and lightning-fast websites using modern HTML, CSS, and clean Javascript. I focus on creating polished interfaces, satisfying user experiences, and code structures that scale.
+          </p>
+          
+          <div class="btn-group">
+            <a href="contact.html" class="btn btn-primary" id="btnHeroContact">
+              Let's Connect
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </a>
+            <a href="services.html" class="btn btn-secondary" id="btnHeroServices">View My Services</a>
+          </div>
+          
+          <!-- Key Capabilities Indicators -->
+          <div class="capabilities-mini">
+            <div class="capability-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Responsive Layouts</span>
+            </div>
+            <div class="capability-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Clean Code Practices</span>
+            </div>
+            <div class="capability-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Dynamic Interactivity</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Hero Right Side Avatar -->
+        <div class="hero-right">
+          <div class="hero-avatar-wrapper">
+            <img src="my.jpeg" alt="Mallareddy Kural the Developer" id="heroAvatar">
+          </div>
+          <div class="hero-avatar-glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase Section -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <p class="section-subtitle">A curated collection of full-stack platforms, real-time engines, and database ecosystems I have built.</p>
+        
+        <!-- Category Filters -->
+        <div class="projects-filter" id="projectsFilter">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+          <button class="filter-btn" data-filter="realtime">Real-Time & API</button>
+        </div>
+        
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          
+          <!-- Project 1: VibeCall -->
+          <div class="project-card-wrapper" data-category="fullstack realtime">
+            <div class="glass-card project-card">
+              <div class="project-meta-top">
+                <span class="project-category-badge">Real-Time Video Platform</span>
+                <span class="tech-tag" style="background-color: var(--accent-soft); color: var(--accent); border-color: var(--accent);">Next.js 14</span>
+              </div>
+              <h3>VibeCall 📹</h3>
+              <p>
+                A cutting-edge, full-stack video calling platform styled with a dark YouTube-like dashboard. Features WebRTC peer-to-peer visual channels, Socket.io web messaging, a picture-in-picture draggable call drawer, tiered call timer gating, local WebM record outputs, SQLite database storage, and Sequelize graph mappings.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">WebSockets</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">JWT Auth</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Mallareddy25/vibe-call-v2" target="_blank" class="btn-code">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                  Source
+                </a>
+                <a href="https://vibe-call-v2.netlify.app/" target="_blank" class="btn-live">
+                  Live Demo
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Project 2: Cars24 Clone -->
+          <div class="project-card-wrapper" data-category="fullstack">
+            <div class="glass-card project-card">
+              <div class="project-meta-top">
+                <span class="project-category-badge">Auto Appraisal Platform</span>
+                <span class="tech-tag" style="background-color: var(--accent-soft); color: var(--accent); border-color: var(--accent);">.NET 8 API</span>
+              </div>
+              <h3>Cars24 Clone 🚗</h3>
+              <p>
+                A high-fidelity car bidding and inventory platform model. Coded structured user logins, multi-parameter product sorting, geofencing GPS coordinates boundary searches, an administrative dashboard, lead generation upload routes, wallet bonus tracking systems, and automated SQL database migrations.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">C# ASP.NET</span>
+                <span class="tech-tag">SQL Server</span>
+                <span class="tech-tag">EF Core</span>
+                <span class="tech-tag">Geospatial</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Mallareddy25/cars24-platform" target="_blank" class="btn-code">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                  Source
+                </a>
+                <a href="https://cars24-clone-rosy.vercel.app/" target="_blank" class="btn-live">
+                  Live Demo
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Restaurant Template -->
+          <div class="project-card-wrapper" data-category="fullstack">
+            <div class="glass-card project-card">
+              <div class="project-meta-top">
+                <span class="project-category-badge">Dining Ordering Portal</span>
+                <span class="tech-tag" style="background-color: var(--accent-soft); color: var(--accent); border-color: var(--accent);">Next.js</span>
+              </div>
+              <h3>Gourmet Diner 🍔</h3>
+              <p>
+                A premium full-stack restaurant and digital ordering system. Designed interactive table booking, animated custom food category grid lists, animated cart sliders with real-time recalculations, administrative reservation logs, and clean SQLite database support.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">Cart Logic</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Mallareddy25/restaurant-template" target="_blank" class="btn-code">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                  Source
+                </a>
+                <a href="https://restaurant-templaate.netlify.app/" target="_blank" class="btn-live">
+                  Live Demo
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Standard Gym -->
+          <div class="project-card-wrapper" data-category="fullstack">
+            <div class="glass-card project-card">
+              <div class="project-meta-top">
+                <span class="project-category-badge">Fitness Landing Hub</span>
+                <span class="tech-tag" style="background-color: var(--accent-soft); color: var(--accent); border-color: var(--accent);">Front-End</span>
+              </div>
+              <h3>Standard Gym 🏋️‍♂️</h3>
+              <p>
+                A premium, responsive gym landing hub custom-engineered for Standard Gym Kalaburagi. Features highly stylized bodybuilding calendars, Zumba HIIT class grids, interactive member registration portals, custom trainers showcase layout grids, and a Google Map integration.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">FontAwesome</span>
+                <span class="tech-tag">Responsive</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Mallareddy25/standard-gym" target="_blank" class="btn-code">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                  Source
+                </a>
+                <a href="https://stirring-cocada-533d02.netlify.app/" target="_blank" class="btn-live">
+                  Live Demo
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Project 5: MyWallet -->
+          <div class="project-card-wrapper" data-category="fullstack">
+            <div class="glass-card project-card">
+              <div class="project-meta-top">
+                <span class="project-category-badge">Personal Finance Utility</span>
+                <span class="tech-tag" style="background-color: var(--accent-soft); color: var(--accent); border-color: var(--accent);">Next.js</span>
+              </div>
+              <h3>MyWallet App 💳</h3>
+              <p>
+                An intuitive finance manager tool featuring transaction calculations and balance updates. Engineered a dashboard mapping user category costs visually. Designed custom income/expense form entries, budget limit notifications, and local browser state backups.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">C# .NET 8</span>
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">EF Core</span>
+                <span class="tech-tag">Analytical Charts</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Mallareddy25/mywallet" target="_blank" class="btn-code" style="flex: 1;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                  Source Code
+                </a>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Toast Notification System -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="logo">Mallareddy<span>.dev</span></a>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="copyrightYear">2026</span> Mallareddy Kural. All rights reserved.</p>
+        <p>Engineered with HTML, CSS, and Vanilla JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File Link -->
+  <script src="script.js"></script>
+</body>
+</html>
